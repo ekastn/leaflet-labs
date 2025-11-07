@@ -12,12 +12,3 @@ const marker = L.marker([-6.874438150239706, 107.57574271096526])
     .addTo(map)
     .bindPopup("<b>ULBI!</b>")
     .openPopup();
-
-// Add a circle
-L.circle([-6.874438150239706, 107.57574271096526], {
-    color: "red",
-    fillColor: "#f03",
-    fillOpacity: 0.2,
-    radius: 500,
-})
-    .addTo(map)
